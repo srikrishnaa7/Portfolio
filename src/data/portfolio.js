@@ -85,8 +85,8 @@ export const portfolioData = {
         "Integrated Gemini API to generate real-time automated business insights and sales reports.",
         "Built a responsive React interactive dashboard visualization for pharmacy owners."
       ],
-      github: "",
-      demo: "https://github.com/srikrishnaa7/Virtual-Mouse-with-Hand-Gesture-Recognition",
+      github: "https://github.com/srikrishnaa7/Pharma-Sales-Forecasting",
+      demo: "https://github.com/srikrishnaa7/Pharma-Sales-Forecasting",
       image: "/images/pharma_sales.webp"
     },
     {
