@@ -10,7 +10,7 @@ export const portfolioData = {
     location: "Coimbatore, India",
     email: "srikrishnaat@gmail.com",
     linkedin: "https://www.linkedin.com/in/sri-krishnaa-t-672713258/",
-    github: "https://github.com/srikrishnaa7?tab=repositories",
+    github: "https://github.com/srikrishnaa7",
     leetcode: "https://leetcode.com/srikrishnaa7",
     hackerrank: "https://www.hackerrank.com/profile/srikrishnaat",
     formspreeId: "mnjenkvn", // Active Formspree form ID
@@ -100,8 +100,8 @@ export const portfolioData = {
         "Engineered NLP tokenization pipelines to match symptoms with personalized recommendations.",
         "Generates dynamic, downloadable PDF health reports mapping symptoms and advice."
       ],
-      github: "",
-      demo: "https://github.com/srikrishnaa7/Virtual-Mouse-with-Hand-Gesture-Recognition",
+      github: "https://github.com/srikrishnaa7/Medical-Recommendation-System",
+      demo: "https://github.com/srikrishnaa7/Medical-Recommendation-System",
       image: "/images/medical_rec.webp"
     },
     {
