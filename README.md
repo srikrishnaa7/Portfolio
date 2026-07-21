@@ -1,4 +1,4 @@
-# 💼 Sri Krishna | Developer Portfolio
+# 💼 Sri Krishnaa T | Developer Portfolio
 
 A modern, responsive personal portfolio website built to showcase my projects, technical skills, education, certifications, and achievements. The portfolio provides an overview of my journey as an aspiring Software Engineer and serves as a central hub for recruiters and developers to learn more about me.
 
