@@ -14,7 +14,7 @@ export const portfolioData = {
     leetcode: "https://leetcode.com/srikrishnaa7",
     hackerrank: "https://www.hackerrank.com/profile/srikrishnaat",
     formspreeId: "mnjenkvn", // Active Formspree form ID
-    resumeUrl: "https://drive.google.com/file/d/1wjmO05fDb1FHXDREXxXr-riiYyL8mzHs/view?usp=sharing",
+    resumeUrl: "https://drive.google.com/file/d/1kwD4py6P2ik8z5vc7b0jlY3zedDefixt/view?usp=drive_link",
     stats: [
       { label: "AI/ML Projects", value: "5+" },
       { label: "Internship", value: "1" },
@@ -23,7 +23,7 @@ export const portfolioData = {
     ]
   },
   about: {
-    bio: "I'm an Artificial Intelligence and Data Science undergraduate passionate about developing AI-powered solutions that solve real-world problems. My interests include Machine Learning, NLP, Computer Vision, and Full Stack Development. I enjoy transforming ideas into scalable, production-ready applications using Python, Java, FastAPI, Flask, React, and modern AI technologies. I enjoy collaborating in Agile development environments and continuously learning emerging AI technologies."
+    bio: "I'm an Artificial Intelligence and Data Science undergraduate passionate about developing AI-powered solutions that solve real-world problems. My interests include Machine Learning, NLP, Computer Vision, and Full Stack Development. I enjoy transforming ideas into scalable, production-ready applications using Python, Java, Spring Boot, REST APIs, FastAPI, React, and modern AI technologies. I enjoy collaborating in Agile development environments and continuously learning emerging AI technologies."
   },
   skills: [
     {
@@ -49,8 +49,9 @@ export const portfolioData = {
     {
       category: "Frameworks & Web",
       items: [
+        { name: "Spring Boot", level: 85 },
+        { name: "REST API", level: 85 },
         { name: "FastAPI", level: 85 },
-        { name: "Flask", level: 80 },
         { name: "React", level: 75 }, // Intermediate
         { name: "HTML5", level: 90 },
         { name: "CSS3", level: 85 }
